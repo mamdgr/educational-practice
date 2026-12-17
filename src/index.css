@@ -1,0 +1,34 @@
+:root {
+  --bg: #e1f8ff;
+  --primary: #216cff;
+  --danger: #ff218b;
+  --card-border: #54b9ff;
+  --input-border: #c6c5c5;
+  --text: #33383d;
+  --muted: #8a94a0;
+  --radius: 15px;
+  --border-width: 2px;
+  --column-gap: 16px;
+  --post-font-size: 24px;
+  --comment-font-size: 16px;
+  --base-font-size: 16px;
+  --card-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  --modal-shadow: 0 10px 34px rgba(0, 0, 0, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
